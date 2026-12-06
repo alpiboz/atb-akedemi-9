@@ -1,0 +1,6 @@
+{
+  "name": "ATB AKADEMİ 9",
+  "description": "Türkiye 9. Sınıf MEB Müfredatına (Türkiye Yüzyılı Maarif Modeli 2026–2027) uyumlu, etkileşimli laboratuvarlar, özgün soru bankası, yapay zekâ öğretmeni ve PDF raporlama içeren dijital eğitim platformu. MADE BY ATB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

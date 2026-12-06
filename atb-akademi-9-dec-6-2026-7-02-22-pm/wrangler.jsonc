@@ -1,0 +1,32 @@
+{
+  // ATB AKADEMİ 9 — Cloudflare Workers + Static Assets Yapılandırması (MADE BY ATB)
+  // Otomatik GitHub -> Cloudflare dağıtımı için güncel 2026 Workers Static Assets mimarisi.
+  "name": "atb-akademi-9",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "ACADEMIC_YEAR": "2026–2027"
+  }
+  // İsteğe bağlı Cloudflare D1 veri tabanı bağlantısı (bkz. docs/CLOUDFLARE-KURULUM.md):
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "atb-akademi-9-db",
+  //     "database_id": "<WRANGLER_D1_CREATE_ILE_OLUSTURULAN_ID>"
+  //   }
+  // ]
+  // Gizli değişkenler asla bu dosyaya yazılmaz! Wrangler ile eklenir:
+  //   npx wrangler secret put GEMINI_API_KEY
+  //   npx wrangler secret put ADMIN_EMAIL
+  //   npx wrangler secret put ADMIN_PASSCODE
+  //   npx wrangler secret put SESSION_SECRET
+}
